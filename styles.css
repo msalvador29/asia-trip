@@ -65,6 +65,13 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--mango); out
   border-radius: 999px; box-shadow: var(--shadow); font-size: 14px; white-space: nowrap;
 }
 .trip-pill b { color: var(--mango); }
+.route-link {
+  margin-left: auto; flex: none; display: flex; align-items: center; gap: 7px;
+  background: var(--paper); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 14px;
+  padding: 11px 16px; border-radius: 999px; box-shadow: var(--shadow); white-space: nowrap;
+}
+.route-link:hover { background: var(--sand); }
+.route-link + .trip-pill { margin-left: 0; }
 
 /* ---------- panels ---------- */
 .panel {
@@ -200,6 +207,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--mango); out
   .brand small { display: none; }
   .brand { padding: 6px 14px 6px 6px; }
   .trip-pill { padding: 10px 14px; font-size: 13px; }
+  .route-link { padding: 10px 12px; font-size: 13px; }
+  .route-link .txt { display: none; }
   .chips { order: 3; width: 100%; }
   .chips button span { display: none; }
   .chips button { flex: 1; }

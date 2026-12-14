@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vietnam → Cambodia — Wanderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="route.css">
+</head>
+<body class="route-page">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="logo">🌴</span>
+      <div>
+        <strong>Wanderboard</strong>
+        <small>Southeast Asia, pinned</small>
+      </div>
+    </a>
+    <div class="route-title">
+      <b>🇻🇳 Vietnam → Cambodia 🇰🇭</b>
+      <small>March 1–30, 2027</small>
+    </div>
+    <a class="trip-pill" href="index.html">← All cities</a>
+  </header>
+
+  <div id="map"></div>
+
+  <aside id="timeline" class="panel tl-panel open" aria-label="Day by day"></aside>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="vn-kh-route.js"></script>
+  <script src="route.js"></script>
+</body>
+</html>
